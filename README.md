@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:30/11/26
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -17,9 +17,9 @@ To create orthographic view of given 3D model
                                                                                                                                                                                                                                                                                             
 1.select a plane and sketch the outline.                                                                                                                                                                                                                                                                                                                                                                                                                                     
 2.extrude the base  
-3.Sketch on a face, draw the raised boss or connecting shape, and extrude it.
-4.Sketch any side tabs or ears and extrude them onto the part.
-5.Sketch circles where holes go and use Extrude Cut through the part.
+3.Sketch on a face, draw the raised boss or connecting shape, and extrude it.                                                                                                                 
+4.Sketch any side tabs or ears and extrude them onto the part.                                                                                                                                
+5.Sketch circles where holes go and use Extrude Cut through the part.                                                                                                                         
 6.Apply Fillet to smooth sharp corners and edges.
 
 
